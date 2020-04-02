@@ -84,7 +84,13 @@ Transmembrane domains are predicted by a program called [TMHMM](https://github.c
 
 ## Transcriptional Regulators
 
-Predicting transcriptional regulators (promoters and terminators) is an interesting challenge with bacteriophage.
+Predicting transcriptional regulators (promoters and terminators) is an interesting challenge with bacteriophages. Some bacteriophages will utilize sigma70 recognized promoter regions to steal polymerase from the host, and then switch to a phage specific promoter once they have modified the host polymerase. We can use [bTSSfinder](https://www.cbrc.kaust.edu.sa/btssfinder/) to predict sigma70 promoter regions. 
+Unfortunately, phage specific promoters are difficult to predict, and this is an on-going project.
+
+Phage terminators are much easier to predict. Rho-independent terminators are common and have a characteristic hairpin loop that can easily be predicted by software. We use [TransTermHP](https://www.cbcb.umd.edu/software/transtermhp) for this prediction.
+
+Being able to determine transcriptional regulators helps identify regions of phage genes that are encoded together. It is highly recommended that you review this [brief summary](http://www.bioinfo.org.cn/book/biochemistry/chapt27/bio6.htm) of phage gene regulation as a primer. Additional useful papers include:
+* [Transcription regulation mechanisms of bacteriophages: Recent advances and future prospects](http://www.ncbi.nlm.nih.gov/pubmed/25482231)
 
 
 ## Functional Annotation

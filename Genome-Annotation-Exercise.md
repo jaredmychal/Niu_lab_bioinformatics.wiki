@@ -26,8 +26,10 @@ You should now be in your conda environment! This won't seem very different than
 Make sure you save this file to your machine as a fasta file, like 'X12K.fasta'.
 
 2. Use prokka to predict the ORFs, tRNA, ncRNA, and signal peptides for X12K using the following command:
-> prokka --kingdom Viruses --gcode 11 --rfam --force -- outdir X12K_results X12K.fasta 
+> prokka --kingdom Viruses --gcode 11 --rfam --force -- outdir annotation_results X12K.fasta 
 
 This should run and output a collection of files under X12K_results. 
 To see what each command above is doing, type the following:
 > prokka --help
+
+Now we should look at the files produced by prokka. Specifically we want to look at the file that ends with the extension .gbk. This is a GenBank file and contains the genome, the predicted ORFs, the translated proteins, and any additional information from prokka. This file format is the same as what you might download from NCBI when you are interested in a specific organism's genome.

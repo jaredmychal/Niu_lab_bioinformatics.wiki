@@ -4,6 +4,9 @@
 
 Genome annotation is an important step in characterizing an organism based on the predicted function of their protein products.
 How it works:
+
+# Gene Prediction
+
 1. The assembled genome is processed by an application that predicts open reading frames. This can be done by a number of different programs. In our phage annotation pipeline, we use a program called [prokka](https://github.com/tseemann/prokka).
 Open reading frames are predicted by a program called [prodigal](https://github.com/hyattpd/Prodigal) which is built into prokka. Prodigal scans the entire genome looking for start codons (ATG, GTG, TTG) and then identifies all possible open reading frames (ORFs). Each ORF is then reviewed using a complex assortment of scoring and tests to determine the most likely ORF. If you want to learn more, take a look at the [paper published describing prodigal from 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2848648/).
 Below is an example of the start of an assembled genome. Afterwards, we see the predicted ORF has been identified by prokka. *PLEASE NOTE* This gene is predicted to be transcribed in the reverse direction, so the bases will not match here.
@@ -41,8 +44,12 @@ KEACNQLWRWVYYYNPKTKKREVSRGIKNRRAEEYAYCVKEL
 3. Now that ORFs (or genes) have been predicted, and the protein they encode has also been predicted based on a conserved set of representative proteins, we can start to do more predictions based on this information. Perhaps we want to know if any of the proteins might be or contain a signal peptide region, or we would like to know if any of the proteins are expected to be toxins.
 We can do this using a variety of tools. 
 
-4. RNA prediction is one of the final steps conducted by prokka. Using a collection of different tools, we can predict tRNA and non-coding RNA based on our assembled genome.
+## Coding and Non-coding RNA Prediction
 
+RNA prediction is one of the final steps conducted by prokka. Using a collection of different tools, we can predict **tRNA**, **rRNA**, and **non-coding RNA** based on our assembled genome. To do these predictions, prokka incorporates three different tools: 
+tRNA: Aragorn
+rRNA: Barrnap or RNAmmer
+ncRNA: Infernal
 
 ***
 
@@ -62,4 +69,9 @@ Abricate can be used on any file containing protein sequences, including metagen
 3. [CARD](https://card.mcmaster.ca/) (The Comprehensive Antibiotic Resistance Database) is a third tool that we will look to implement that is developed by a group out of McMaster. It uses the same concept as the previous two tools using a curated database to provide information on AMR genes.
 
 
-## Signal Peptides
+## Signal Peptides and Transmembrane Domains
+
+[SignalP 5.0](http://www.cbs.dtu.dk/services/SignalP/) is used to predict signalling peptides.
+Signal peptides can help identify proteins which might be transported to the host cell membrane or other cellular locations. This can also be used to potentially identify peptides used in phage-phage communication or phage-host signalling.
+
+Transmembrane domains u

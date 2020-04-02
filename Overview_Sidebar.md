@@ -1,3 +1,3 @@
 ### Overview 
-Home
-Genome Annotation
+* Home
+** Genome Annotation

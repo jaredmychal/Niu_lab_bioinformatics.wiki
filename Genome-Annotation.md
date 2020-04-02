@@ -1,3 +1,5 @@
+![](https://github.com/jaredmychal/Niu_lab_bioinformatics/blob/master/Genome%20Annotation.jpeg)
+
 # Genome Annotation Introduction
 
 Genome annotation is an important step in characterizing an organism based on the predicted function of their protein products.

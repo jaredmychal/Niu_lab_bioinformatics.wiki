@@ -39,7 +39,8 @@ KEACNQLWRWVYYYNPKTKKREVSRGIKNRRAEEYAYCVKEL
 3. Now that ORFs (or genes) have been predicted, and the protein they encode has also been predicted based on a conserved set of representative proteins, we can start to do more predictions based on this information. Perhaps we want to know if any of the proteins might be or contain a signal peptide region, or we would like to know if any of the proteins are expected to be toxins.
 We can do this using a variety of tools. 
 
-### In the next page I will outline what tools we use in our phage annotation and why.
+4. RNA prediction is one of the final steps conducted by prokka. Using a collection of different tools, we can predict tRNA and non-coding RNA based on our assembled genome.
+
 
 ***
 
@@ -51,4 +52,12 @@ When annotating bacteriophage genomes, there are certain characteristics we want
 
 Identifying potential genes in our bacteriophage genome that encode for virulence or antimicrobial resistance factors is an important step in determining if these phages can be used in a phage therapy application. Thankfully there are many fantastic tools available to do this. We use the following two tools, with plans to implement a third.
 
-1. **Abricate** is developed by the creator of prokka and uses a collection of databases that contain known virulence and AMR genes. Once we have predicted the proteins for our organism, we can use abricate to determine if the proteins encoded by our phage match any known virulence or AMR genes in the provided databases. This uses a process very similar to BLAST called Hammer. 
+1. [Abricate](https://github.com/tseemann/abricate) is developed by the creator of prokka and uses a collection of databases that contain known virulence and AMR genes. Once we have predicted the proteins for our organism, we can use abricate to determine if the proteins encoded by our phage match any known virulence or AMR genes in the provided databases. This uses a process very similar to BLAST called Hammer.
+Abricate can be used on any file containing protein sequences, including metagenomic data.
+
+2. [NCBI-AMRFinder Plus](https://github.com/ncbi/amr/wiki/AMRFinder-database) is similar to Abricate as it uses a curated database of known AMR genes from NCBI. It also has the options to input your organism so that it can attempt to predict SNP that might have occurred in these AMR genes.
+
+3. [CARD](https://card.mcmaster.ca/) (The Comprehensive Antibiotic Resistance Database) is a third tool that we will look to implement that is developed by a group out of McMaster. It uses the same concept as the previous two tools using a curated database to provide information on AMR genes.
+
+
+## Signal Peptides

@@ -39,5 +39,5 @@ KEACNQLWRWVYYYNPKTKKREVSRGIKNRRAEEYAYCVKEL
 3. Now that ORFs (or genes) have been predicted, and the protein they encode has also been predicted based on a conserved set of representative proteins, we can start to do more predictions based on this information. Perhaps we want to know if any of the proteins might be or contain a signal peptide region, or we would like to know if any of the proteins are expected to be toxins.
 We can do this using a variety of tools. 
 
-## In the next page I will outline what tools we use in our phage annotation and why.
+### In the next page I will outline what tools we use in our phage annotation and why.
 [Protein Functions](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki/Protein-Functions)

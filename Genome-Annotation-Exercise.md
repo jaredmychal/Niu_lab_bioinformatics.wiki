@@ -19,12 +19,13 @@ Now lets review what the command above is doing. "conda create -n annotation" is
 
 You should now be in your conda environment! This won't seem very different than how things looked before, but this is essentially a "virtual" environment that will exist separate from your operating system in a sense.
 
+## Annotate a genome with Prokka
 
-3. Get a copy of an assembled genome. You can use this one to try out. [X12K](https://github.com/jaredmychal/Niu_lab_bioinformatics/blob/master/Escherichia_phage_VB_EcoS_X12K.fasta)
+1. Get a copy of an assembled genome. You can use this one to try out. [X12K](https://github.com/jaredmychal/Niu_lab_bioinformatics/blob/master/Escherichia_phage_VB_EcoS_X12K.fasta)
 
 Make sure you save this file to your machine as a fasta file, like 'X12K.fasta'.
 
-4. Use prokka to predict the ORFs, tRNA, ncRNA, and signal peptides for X12K using the following command:
+2. Use prokka to predict the ORFs, tRNA, ncRNA, and signal peptides for X12K using the following command:
 > prokka --kingdom Viruses --gcode 11 --rfam --force -- outdir X12K_results {location you save the fasta file}/X12K.fasta 
 
 This should run and output a collection of files under X12K_results. 

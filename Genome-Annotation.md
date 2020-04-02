@@ -22,4 +22,19 @@ GATGCAATGAAAGAGGCAGTAAACAGCATTCTTGATATGCTTTAA
 
 
 2. Once open reading frames are predicted, protein function prediction is next. Prokka does this by using different databases of representative proteins from major taxonomic groups (Bacteria, Eukaryotes, Viruses). Prokka then uses BLAST to determine the most likely protein based on the best match from the available databases. To improve this function, we have added a local copy of the NCBI Refseq_protein database for all viral proteins.
-3.
+The hypothetical protein above is shown as translated below. "Hypothetical protein" indicates the function of the most similar protein in the BLAST database has no known function as of yet.
+
+> >Escherichia_phage_VB_EcoS_X12K_00001 hypothetical protein
+MSEPKNAPVVQGGNFKELYKKKFGTVLAKNRAMTPEQLFDLSVKYFEWAEDNAIKASESA
+SFQGGVYESLVHKPRVFTWTGYRLFIGASEAAIIKWKREEEYSEVMEFVESVINEQKFQL
+AANGVINASFIGKDLGIDKPASINIENSSASASTVVATTEDAMKEAVNSILDML
+
+Below is a protein with BLAST database match that has a known function. As you can see the protein name changes to reflect this.
+
+> >Escherichia_phage_VB_EcoS_X12K_00042 SAR-endolysin
+MSLKNNVIGASIGAALTLTPTLLERIEGIEYEVYYDIAGVPTVCSGITGPDVIPGKKYTK
+RECDALLIKHIGVAQRYVDKKVKVEIPVTMRASLYSFTFNVGTSAFGSSTMLKLINQGKH
+KEACNQLWRWVYYYNPKTKKREVSRGIKNRRAEEYAYCVKEL
+
+3. Now that ORFs (or genes) have been predicted, and the protein they encode has also been predicted based on a conserved set of representative proteins, we can start to do more predictions based on this information. Perhaps we want to know if any of the proteins might be or contain a signal peptide region, or we would like to know if any of the proteins are expected to be toxins.
+We can do this using a variety of tools. In the next page I will outline what tools we use in our phage annotation and why.

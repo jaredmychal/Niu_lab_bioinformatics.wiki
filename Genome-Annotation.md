@@ -79,4 +79,12 @@ Abricate can be used on any file containing protein sequences, including metagen
 [SignalP 5.0](http://www.cbs.dtu.dk/services/SignalP/) is used to predict signalling peptides.
 Signal peptides can help identify proteins which might be transported to the host cell membrane or other cellular locations. This can also be used to potentially identify peptides used in phage-phage communication or phage-host signalling.
 
-Transmembrane domains u
+Transmembrane domains are predicted by a program called [TMHMM](https://github.com/dansondergaard/tmhmm.py) which predicts the transmembrane domain helices of proteins embedded in the membrane. 
+
+
+## Transcriptional Regulators
+
+Predicting transcriptional regulators (promoters and terminators) is an interesting challenge with bacteriophage.
+
+
+## Functional Annotation

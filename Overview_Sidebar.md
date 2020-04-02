@@ -1,4 +1,6 @@
 ### Overview 
-* [Home](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki) 
+* [Home](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki)
+* Required background knowledge
 * [Genome Annotation](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki/Genome-Annotation)
+* [Annotation Exercise](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki/Genome-Annotation-Exercise)
 * [Appendix and Definitions](https://github.com/jaredmychal/Niu_lab_bioinformatics/wiki/Appendix-and-Definitions)

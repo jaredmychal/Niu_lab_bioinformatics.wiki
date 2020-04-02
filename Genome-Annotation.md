@@ -41,6 +41,8 @@ We can do this using a variety of tools.
 
 ### In the next page I will outline what tools we use in our phage annotation and why.
 
+***
+
 # Predicting protein functions using bioinformatic applications
 
 When annotating bacteriophage genomes, there are certain characteristics we want to identify and screen for so that we can better understand the phage we are studying.

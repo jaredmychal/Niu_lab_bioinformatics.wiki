@@ -13,9 +13,20 @@ Once you have installed conda, do the following:
 
 Now lets review what the command above is doing. "conda create -n annotation" is telling miniconda (which we just installed) to create a new environment called 'annotation'. Then we are saying we want our annotation environment to include the programs listed (prokka abricate ncbi-amrfinderplus infernal transtermhp). Programs can be added or removed at any time, but this lets us get started with some useful programs.
 
+
 2. Activate your conda environment with the following command:
 > conda activate annotation
 
 You should now be in your conda environment! This won't seem very different than how things looked before, but this is essentially a "virtual" environment that will exist separate from your operating system in a sense.
 
-3. Get a copy of an assembled genome. You can use this one to try out.
+
+3. Get a copy of an assembled genome. You can use this one to try out. [X12K](https://github.com/jaredmychal/Niu_lab_bioinformatics/blob/master/Escherichia_phage_VB_EcoS_X12K.fasta)
+
+Make sure you save this file to your machine as a fasta file, like 'X12K.fasta'.
+
+4. Use prokka to predict the ORFs, tRNA, ncRNA, and signal peptides for X12K using the following command:
+> prokka --kingdom Viruses --gcode 11 --rfam --force -- outdir X12K_results {location you save the fasta file}/X12K.fasta 
+
+This should run and output a collection of files under X12K_results. 
+To see what each command above is doing, type the following:
+> prokka --help

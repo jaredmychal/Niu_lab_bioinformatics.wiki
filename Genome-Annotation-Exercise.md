@@ -26,7 +26,7 @@ You should now be in your conda environment! This won't seem very different than
 Make sure you save this file to your machine as a fasta file, like 'X12K.fasta'.
 
 2. Use prokka to predict the ORFs, tRNA, ncRNA, and signal peptides for X12K using the following command:
-> prokka --kingdom Viruses --gcode 11 --rfam --force -- outdir annotation_results X12K.fasta 
+> prokka --kingdom Viruses --gcode 11 --addgene --addmrna --rfam --force -- outdir annotation_results X12K.fasta 
 
 This should run and output a collection of files under X12K_results. 
 To see what each command above is doing, type the following:

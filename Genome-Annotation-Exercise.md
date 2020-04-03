@@ -46,6 +46,8 @@ Now we should look at the files produced by prokka. Specifically we want to look
 We can continue to use the command line to search our organism to see if there are potential virulence or AMR systems present. 
 Prokka has predicted proteins for us and provided them in FASTA format under the file "X12K.faa". We can also provide a file to abricate and ncbi-amrfinderplus to have them scan different databases of proteins. For Abricate we will use the GenBank file we looked at previously. This is because Abricate uses DNA sequences not AA sequences for identifying virulence and AMR factors.
 
+### Abricate
+
 Let's start with abricate. We are going to have it scan 4 different databases, and then combine all the results into one summary table.
 First we need to tell it to build our databases to be scanned.
 > abricate --setupdb
@@ -60,5 +62,7 @@ abricate -db vfdb annotation_results/X12K.gbf > annotation_results/X12K_vfdb.tbl
 abricate --summary annotation_results/X12K_ncbiamr.tbl annotation_results/X12K_resfinder.tbl annotation_results/X12K_argannot.tbl annotation_results/X12K_vfdb.tbl > annotation_results/X12K_abricate_summary.tbl
 
 
+### NCBI AMR-Finder
 
+> conda install -y -c bioconda ncbi-amrfinderplus
 

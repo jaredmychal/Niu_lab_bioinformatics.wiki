@@ -15,7 +15,10 @@ Now lets review what the command above is doing. "conda create -n annotation" is
 
 
 2. Activate your conda environment with the following command:
-> conda activate annotation
+> conda activate annotation \
+conda config --add channels defaults \
+conda config --add channels bioconda \
+conda config --add channels conda-forge 
 
 You should now be in your conda environment! This won't seem very different than how things looked before, but this is essentially a "virtual" environment that will exist separate from your operating system in a sense.
 

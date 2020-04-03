@@ -99,8 +99,16 @@ Unfortunately, phage specific promoters are difficult to predict, and this is an
 
 ## Functional Annotation
 
-Functional annotation is a useful way to study an organism and how it might function in the environment. This annotation uses established databases of conserved proteins to predict what function our phage proteins might have. Some of these databases you may have heard of, like KEGG, pfam, or COG. We use two different tools which both provide enrichment of our protein data so that we also can look at how these phage proteins relate to these much larger databases.
+Functional annotation is a useful way to study an organism and how it might function in the environment. This annotation uses established databases of conserved proteins, grouped into families, to predict what function our phage proteins might have. Some of these families of proteins you may have heard of, like KEGG, pfam, or COG. We use two different tools which both provide enrichment of our protein data so that we also can look at how these phage proteins relate to these much larger databases.
 
-1. InterProScan 5
+1. [InterProScan 5](https://www.ebi.ac.uk/interpro/search/sequence/) "is a database which integrates together predictive information about proteins' function from a number of partner resources, giving an overview of the families that a protein belongs to and the domains and sites it contains."
 
-2. Eggnog-Mapper v2
+2. [Eggnog-Mapper](http://eggnog-mapper.embl.de/) "is a tool for functional annotation of large sets of sequences based on fast orthology assignments using precomputed eggNOG v5.0 clusters and phylogenies."
+
+
+***
+
+# Reviewing your annotation in Geneious
+
+Once the annotation is completed, it is important to review the data in a genome browser like Geneious.
+In Geneious, you can view the newly annotated genome to see proteins, transcriptional regulators, tRNA, etc. This also gives you a chance to look for any anomalies. 

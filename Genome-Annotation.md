@@ -76,21 +76,31 @@ Abricate can be used on any file containing protein sequences, including metagen
 
 ## Signal Peptides and Transmembrane Domains
 
-[SignalP 5.0](http://www.cbs.dtu.dk/services/SignalP/) is used to predict signalling peptides.
+We want to predict any potential signal peptides or protein regions with transmembrane domains as these can be useful in identifying phage proteins that interact with the bacterial hosts membrane.
+
+1. [SignalP 5.0](http://www.cbs.dtu.dk/services/SignalP/) is used to predict signalling peptides.
 Signal peptides can help identify proteins which might be transported to the host cell membrane or other cellular locations. This can also be used to potentially identify peptides used in phage-phage communication or phage-host signalling.
 
-Transmembrane domains are predicted by a program called [TMHMM](https://github.com/dansondergaard/tmhmm.py) which predicts the transmembrane domain helices of proteins embedded in the membrane. 
+2. Transmembrane domains are predicted by a program called [TMHMM](https://github.com/dansondergaard/tmhmm.py) which predicts the transmembrane domain helices of proteins embedded in the membrane. 
 
 
 ## Transcriptional Regulators
 
-Predicting transcriptional regulators (promoters and terminators) is an interesting challenge with bacteriophages. Some bacteriophages will utilize sigma70 recognized promoter regions to steal polymerase from the host, and then switch to a phage specific promoter once they have modified the host polymerase. We can use [bTSSfinder](https://www.cbrc.kaust.edu.sa/btssfinder/) to predict sigma70 promoter regions. 
-Unfortunately, phage specific promoters are difficult to predict, and this is an on-going project.
-
-Phage terminators are much easier to predict. Rho-independent terminators are common and have a characteristic hairpin loop that can easily be predicted by software. We use [TransTermHP](https://www.cbcb.umd.edu/software/transtermhp) for this prediction.
-
 Being able to determine transcriptional regulators helps identify regions of phage genes that are encoded together. It is highly recommended that you review this [brief summary](http://www.bioinfo.org.cn/book/biochemistry/chapt27/bio6.htm) of phage gene regulation as a primer. Additional useful papers include:
 * [Transcription regulation mechanisms of bacteriophages: Recent advances and future prospects](http://www.ncbi.nlm.nih.gov/pubmed/25482231)
 
+Predicting transcriptional regulators (promoters and terminators) is an interesting challenge with bacteriophages, especially for promoters.
+ 
+1. Some bacteriophages will utilize sigma70 recognized promoter regions to steal polymerase from the host, and then switch to a phage specific promoter once they have modified the host polymerase. We can use [bTSSfinder](https://www.cbrc.kaust.edu.sa/btssfinder/) to predict sigma70 promoter regions. 
+Unfortunately, phage specific promoters are difficult to predict, and this is an on-going project.
+
+2. Phage terminators are much easier to predict. Rho-independent terminators are common and have a characteristic hairpin loop that can easily be predicted by software. We use [TransTermHP](https://www.cbcb.umd.edu/software/transtermhp) for this prediction.
+
 
 ## Functional Annotation
+
+Functional annotation is a useful way to study an organism and how it might function in the environment. This annotation uses established databases of conserved proteins to predict what function our phage proteins might have. Some of these databases you may have heard of, like KEGG, pfam, or COG. We use two different tools which both provide enrichment of our protein data so that we also can look at how these phage proteins relate to these much larger databases.
+
+1. InterProScan 5
+
+2. Eggnog-Mapper v2

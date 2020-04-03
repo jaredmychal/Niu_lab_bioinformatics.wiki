@@ -21,7 +21,7 @@ You should now be in your conda environment! This won't seem very different than
 
 ## Annotate a genome with Prokka
 
-1. Get a copy of an assembled genome. You can use this one to try out. [X12K](https://github.com/jaredmychal/Niu_lab_bioinformatics/blob/master/Escherichia_phage_VB_EcoS_X12K.fasta)
+1. Get a copy of an assembled genome. You can use this one to try out. [X12K](https://raw.githubusercontent.com/jaredmychal/Niu_lab_bioinformatics/master/Escherichia_phage_VB_EcoS_X12K.fasta)
 
 Make sure you save this file to your machine as a fasta file, like 'X12K.fasta'.
 

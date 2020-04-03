@@ -50,10 +50,10 @@ First we need to tell it to build our databases to be scanned.
 
 Now we can have it scan the select databases of interest:
 
-> abricate -db ncbi annotation_results/X12K.gbk > annotation_results/X12K_ncbiamr.tbl \
-abricate -db resfinder annotation_results/X12K.gbk > annotation_results/X12K_resfinder.tbl \
-abricate -db argannot annotation_results/X12K.gbk > annotation_results/X12K_argannot.tbl \
-abricate -db vfdb annotation_results/X12K.gbk > annotation_results/X12K_vfdb.tbl \
+> abricate -db ncbi annotation_results/X12K.gbf > annotation_results/X12K_ncbiamr.tbl \
+abricate -db resfinder annotation_results/X12K.gbf > annotation_results/X12K_resfinder.tbl \
+abricate -db argannot annotation_results/X12K.gbf > annotation_results/X12K_argannot.tbl \
+abricate -db vfdb annotation_results/X12K.gbf > annotation_results/X12K_vfdb.tbl \
 abricate --summary annotation_results/X12K_ncbiamr.tbl annotation_results/X12K_resfinder.tbl annotation_results/X12K_argannot.tbl annotation_results/X12K_vfdb.tbl > annotation_results/X12K_abricate_summary.tbl
 
 

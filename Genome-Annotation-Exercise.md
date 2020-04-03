@@ -41,7 +41,7 @@ Now we should look at the files produced by prokka. Specifically we want to look
 # Identify any virulence or AMR genes/proteins present in our organism
 
 We can continue to use the command line to search our organism to see if there are potential virulence or AMR systems present. 
-Prokka has predicted proteins for us and provided them in FASTA format under the file "X12K.faa". We can also provide a file to abricate and ncbi-amrfinderplus to have them scan different databases of proteins. For Abricate we will use the GenBank file we looked at previously.
+Prokka has predicted proteins for us and provided them in FASTA format under the file "X12K.faa". We can also provide a file to abricate and ncbi-amrfinderplus to have them scan different databases of proteins. For Abricate we will use the GenBank file we looked at previously. This is because Abricate uses DNA sequences not AA sequences for identifying virulence and AMR factors.
 
 Let's start with abricate. We are going to have it scan 4 different databases, and then combine all the results into one summary table.
 First we need to tell it to build our databases to be scanned.

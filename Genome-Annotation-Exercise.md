@@ -44,6 +44,12 @@ We can continue to use the command line to search our organism to see if there a
 Prokka has predicted proteins for us and provided them in FASTA format under the file "X12K.faa". We can also provide a file to abricate and ncbi-amrfinderplus to have them scan different databases of proteins. For Abricate we will use the GenBank file we looked at previously.
 
 Let's start with abricate. We are going to have it scan 4 different databases, and then combine all the results into one summary table.
+First we need to tell it to build our databases to be scanned.
+> abricate --setupdb
+
+
+Now we can have it scan the select databases of interest:
+
 > abricate -db ncbi annotation_results/X12K.gbk > annotation_results/X12K_ncbiamr.tbl \
 abricate -db resfinder annotation_results/X12K.gbk > annotation_results/X12K_resfinder.tbl \
 abricate -db argannot annotation_results/X12K.gbk > annotation_results/X12K_argannot.tbl \
